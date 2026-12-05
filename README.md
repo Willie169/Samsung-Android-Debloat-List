@@ -324,7 +324,7 @@ Arguments passed to it will be passed to ADB.
 
 ## Useful ADB Commands
 
-Run in ADB shell unless otherwise specified.
+### Run in ADB Shell
 
 List users:
 ```
@@ -378,13 +378,13 @@ On Android 14+, let persistent notifications posted by an app of user 0 be dismi
 ```
 appops set --user 0 <package_name> SYSTEM_EXEMPT_FROM_DISMISSIBLE_NOTIFICATIONS default
 ```
-On Android 14+, let persistent notifications posted by all apps of user 0 not be dismissible through the UI (i.e. behave as they did prior to Android 14) (run in ADB shell):
+On Android 14+, let persistent notifications posted by all apps of user 0 not be dismissible through the UI (i.e. behave as they did prior to Android 14):
 ```
 for pkg in $(pm list packages --user 0 -f | sed "s/.*=//"); do
   appops set --user 0 "$pkg" SYSTEM_EXEMPT_FROM_DISMISSIBLE_NOTIFICATIONS allow
 done
 ```
-On Android 14+, let persistent notifications posted by all apps of user 0 be dismissible through the UI (run in ADB shell):
+On Android 14+, let persistent notifications posted by all apps of user 0 be dismissible through the UI:
 ```
 for pkg in $(pm list packages --user 0 -f | sed "s/.*=//"); do
   appops set --user 0 "$pkg" SYSTEM_EXEMPT_FROM_DISMISSIBLE_NOTIFICATIONS default
@@ -402,6 +402,23 @@ Change locale of an app of user 0 to a locale (e.g., en-US, zh-TW):
 ```
 cmd locale set-app-locales <package_name> --user 0 --locales <locale_name>
 ```
+Get current default launcher:
+```
+cmd shortcut get-default-launcher
+```
+Set default launcher:
+```
+cmd set-home-activity "<your_app>/<your_activity>"
+```
+Set default launcher to `com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity` and then set it back to current one:
+```
+old=$(cmd shortcut get-default-launcher | head -n1 | cut -d'{' -f 2 | cut -d'}' -f 1)
+cmd package set-home-activity "com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity"
+cmd package set-home-activity "$old"
+```
+
+### Run outside ADB Shell
+
 List uninstalled system apps of user 0: Run outside ADB shell, assuming that interactive ADB shell can be accessed with `rish`.
 ```
 diff -U 0 <(echo 'pm list packages --user 0 && exit' | rish | sort) <(echo 'pm list packages -u --user 0 && exit' | rish | sort) | sed -E 's/^\+\+\+//' | grep '^+' | sed 's/^\+package://' | sort | uniq
