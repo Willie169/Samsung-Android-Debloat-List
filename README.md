@@ -288,7 +288,7 @@ settings put secure multi_press_timeout 250
 settings put secure tap_duration_threshold 0.0
 settings put secure touch_blocking_period 0.0
 ```
-Disable screen share protections for apps and notification:
+Disable screen share protections for apps and notification (This does not bypass apps that disallow screenshots. For that case, you may use [scrcpy](https://github.com/Genymobile/scrcpy) on [Termux](https://github.com/termux/termux-app) and [termux-x11](https://github.com/termux/termux-x11) to run a display with ADB and view it and screenshot it from Termux:X11):
 ```
 settings put global disable_screen_share_protections_for_apps_and_notifications 1
 ```
