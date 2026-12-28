@@ -1,7 +1,5 @@
 name: run
 on:
-  schedule:
-    - cron: "0 */6 * * *"
   push:
     paths:
       - ".github/workflows/run.yml"
