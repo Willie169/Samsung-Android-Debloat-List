@@ -78,6 +78,7 @@ pm uninstall --user "$line" com.samsung.android.aicore
 pm uninstall --user "$line" com.samsung.android.aircommandmanager
 pm uninstall --user "$line" com.samsung.android.allshare.service.mediashare
 pm uninstall --user "$line" com.samsung.android.app.camera.sticker.facearavatar.preload
+pm uninstall --user "$line" com.samsung.android.app.clipboardedge
 pm uninstall --user "$line" com.samsung.android.app.contacts
 pm uninstall --user "$line" com.samsung.android.app.dressroom
 pm uninstall --user "$line" com.samsung.android.app.earphonetypec

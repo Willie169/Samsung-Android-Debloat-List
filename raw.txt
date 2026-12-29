@@ -77,6 +77,7 @@ com.samsung.android.aicore
 com.samsung.android.aircommandmanager
 com.samsung.android.allshare.service.mediashare
 com.samsung.android.app.camera.sticker.facearavatar.preload
+com.samsung.android.app.clipboardedge
 com.samsung.android.app.contacts
 com.samsung.android.app.dressroom
 com.samsung.android.app.earphonetypec

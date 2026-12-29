@@ -242,6 +242,9 @@
       "packageName": "com.samsung.android.app.camera.sticker.facearavatar.preload"
     },
     {
+      "packageName": "com.samsung.android.app.clipboardedge"
+    },
+    {
       "packageName": "com.samsung.android.app.contacts"
     },
     {
