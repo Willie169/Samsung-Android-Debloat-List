@@ -30,6 +30,7 @@ pm uninstall --user "$line" com.google.android.aicore
 pm uninstall --user "$line" com.google.android.apps.accessibility.voiceaccess
 pm uninstall --user "$line" com.google.android.apps.aiwallpapers
 pm uninstall --user "$line" com.google.android.apps.bard
+pm uninstall --user "$line" com.google.android.apps.maps
 pm uninstall --user "$line" com.google.android.apps.messaging
 pm uninstall --user "$line" com.google.android.apps.restore
 pm uninstall --user "$line" com.google.android.apps.tachyon

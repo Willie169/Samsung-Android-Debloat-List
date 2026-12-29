@@ -98,6 +98,9 @@
       "packageName": "com.google.android.apps.bard"
     },
     {
+      "packageName": "com.google.android.apps.maps"
+    },
+    {
       "packageName": "com.google.android.apps.messaging"
     },
     {

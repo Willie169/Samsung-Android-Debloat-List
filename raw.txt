@@ -29,6 +29,7 @@ com.google.android.aicore
 com.google.android.apps.accessibility.voiceaccess
 com.google.android.apps.aiwallpapers
 com.google.android.apps.bard
+com.google.android.apps.maps
 com.google.android.apps.messaging
 com.google.android.apps.restore
 com.google.android.apps.tachyon

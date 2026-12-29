@@ -30,6 +30,7 @@ pm disable --user "$line" com.google.android.aicore
 pm disable --user "$line" com.google.android.apps.accessibility.voiceaccess
 pm disable --user "$line" com.google.android.apps.aiwallpapers
 pm disable --user "$line" com.google.android.apps.bard
+pm disable --user "$line" com.google.android.apps.maps
 pm disable --user "$line" com.google.android.apps.messaging
 pm disable --user "$line" com.google.android.apps.restore
 pm disable --user "$line" com.google.android.apps.tachyon
