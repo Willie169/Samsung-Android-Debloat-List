@@ -36,3 +36,5 @@ EOFEOF
   printf '{\n  "name": "Samsung Android Debloat List",\n  "description": "https:\\/\\/github.com\\/Willie169\\/Samsung-Android-Debloat-List",\n  "createdDate": %s,\n  "version": "%s",\n  "apps": [\n    {\n      "packageName": "' "$epoch" "$epoch"
   perl -0pe 's/\n/"\n    },\n    {\n      "packageName": "/g; s/,\n    {\n      "packageName": "$/\n  ]\n}/;' raw.txt
 } >canta.json
+
+wget -O 'Universal Android Debloater Next Generation/uad_lists.json' https://raw.githubusercontent.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/main/resources/assets/uad_lists.json

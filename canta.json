@@ -1,8 +1,8 @@
 {
   "name": "Samsung Android Debloat List",
   "description": "https:\/\/github.com\/Willie169\/Samsung-Android-Debloat-List",
-  "createdDate": 1779342848042,
-  "version": "1.0",
+  "createdDate": 1798573085,
+  "version": "1798573085",
   "apps": [
     {
       "packageName": "android.autoinstalls.config.samsung"
