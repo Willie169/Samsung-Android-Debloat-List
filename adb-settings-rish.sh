@@ -8,6 +8,7 @@ settings put secure long_press_timeout 250
 settings put secure multi_press_timeout 250
 settings put secure tap_duration_threshold 0.0
 settings put secure touch_blocking_period 0.0
+settings put global enable_freeform_support 1
 settings put global disable_screen_share_protections_for_apps_and_notifications 1
 device_config set_sync_disabled_for_tests persistent
 device_config put activity_manager max_phantom_processes 2147483647
