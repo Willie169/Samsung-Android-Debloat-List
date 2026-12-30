@@ -32,6 +32,7 @@ EOFEOF
 } >hail.txt
 
 {
-  printf '{\n  "name": "Samsung Android Debloat List",\n  "description": "https:\\/\\/github.com\\/Willie169\\/Samsung-Android-Debloat-List",\n  "createdDate": 1779342848042,\n  "version": "1.0",\n  "apps": [\n    {\n      "packageName": "'
+  epoch="$(git log -1 --format=%ct -- raw.txt 2>/dev/null)"
+  printf '{\n  "name": "Samsung Android Debloat List",\n  "description": "https:\\/\\/github.com\\/Willie169\\/Samsung-Android-Debloat-List",\n  "createdDate": %s,\n  "version": "%s",\n  "apps": [\n    {\n      "packageName": "' "$epoch" "$epoch"
   perl -0pe 's/\n/"\n    },\n    {\n      "packageName": "/g; s/,\n    {\n      "packageName": "$/\n  ]\n}/;' raw.txt
 } >canta.json
